@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobDeals | 2hr Nairobi Delivery | Pay with M-Pesa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --mob-orange: #f97316;
+            --deals-teal: #14b8a6;
+            --deals-teal-dark: #0f766e;
+            --brand-ink: #0b0b0b;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .cart-drawer-open { overflow: hidden; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #888; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #555; }
+        .brand-logo { font-family: 'Poppins', sans-serif; font-weight: 900; letter-spacing: -0.03em; }
+        .brand-tagline { font-family: 'Inter', sans-serif; color: var(--brand-ink); }
+        .btn-brand { background: var(--deals-teal); color: #fff; }
+        .btn-brand:hover { background: var(--mob-orange); }
+        .btn-outline-brand { border: 2px solid var(--deals-teal); color: var(--deals-teal); }
+        .btn-outline-brand:hover { border-color: var(--mob-orange); color: #fff; background: var(--mob-orange); }
+        .hover-orange:hover { color: var(--mob-orange); }
+        .bg-brand-teal { background: var(--deals-teal); }
+        .bg-brand-orange { background: var(--mob-orange); }
+        .text-brand-teal { color: var(--deals-teal); }
+        .text-brand-orange { color: var(--mob-orange); }
+        .border-brand-teal { border-color: var(--deals-teal); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
